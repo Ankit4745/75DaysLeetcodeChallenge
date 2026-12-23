@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0459-repeated-substring-pattern](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0459-repeated-substring-pattern) |
 | [0567-permutation-in-string](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0567-permutation-in-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -714,6 +715,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [0459-repeated-substring-pattern](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0459-repeated-substring-pattern) |
 | [0572-subtree-of-another-tree](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0572-subtree-of-another-tree) |
 | [2301-match-substring-after-replacement](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/2301-match-substring-after-replacement) |
 ## Hash Function
@@ -883,4 +885,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0229-majority-element-ii) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
