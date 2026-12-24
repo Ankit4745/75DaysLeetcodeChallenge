@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0212-word-search-ii) |
+| [0214-shortest-palindrome](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0214-shortest-palindrome) |
 | [0242-valid-anagram](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0344-reverse-string) |
 | [0394-decode-string](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0394-decode-string) |
@@ -724,12 +725,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0459-repeated-substring-pattern) |
 | [0572-subtree-of-another-tree](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0572-subtree-of-another-tree) |
 | [2301-match-substring-after-replacement](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/2301-match-substring-after-replacement) |
 ## Hash Function
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0214-shortest-palindrome) |
 | [0572-subtree-of-another-tree](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0572-subtree-of-another-tree) |
 ## Binary Search Tree
 |  |
@@ -897,13 +900,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Z Algorithm
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0459-repeated-substring-pattern) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0459-repeated-substring-pattern) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0319-bulb-switcher) |
+## Rolling Hash
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0214-shortest-palindrome) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
