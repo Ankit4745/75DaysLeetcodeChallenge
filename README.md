@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0303-range-sum-query-immutable) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0451-sort-characters-by-frequency) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -870,6 +872,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0274-h-index](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0274-h-index) |
 | [1122-relative-sort-array](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/1122-relative-sort-array) |
 | [1833-maximum-ice-cream-bars](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/1833-maximum-ice-cream-bars) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/3517-smallest-palindromic-rearrangement-i) |
