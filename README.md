@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0304-range-sum-query-2d-immutable) |
 | [0322-coin-change](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0347-top-k-frequent-elements) |
+| [0410-split-array-largest-sum](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0417-pacific-atlantic-water-flow) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0304-range-sum-query-2d-immutable) |
+| [0410-split-array-largest-sum](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0525-contiguous-array](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0724-find-pivot-index) |
@@ -446,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0300-longest-increasing-subsequence) |
+| [0410-split-array-largest-sum](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0611-valid-triangle-number) |
 | [0704-binary-search](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0704-binary-search) |
@@ -463,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0179-largest-number](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0179-largest-number) |
+| [0410-split-array-largest-sum](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0611-valid-triangle-number](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0621-task-scheduler) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -502,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0338-counting-bits) |
+| [0410-split-array-largest-sum](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/Ankit4745/75DaysLeetcodeChallenge/tree/master/0877-stone-game) |
